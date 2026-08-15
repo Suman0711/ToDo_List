@@ -1,0 +1,12 @@
+{
+  "name": "toodoo-app",
+  "version": "1.0.0",
+  "description": "Full stack Todo app with React+Vite and Express in Dark Theme",
+  "scripts": {
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
